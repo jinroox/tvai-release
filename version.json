@@ -1,5 +1,5 @@
 {
- "versionCode": 14,
- "versionName": "0.1.14",
- "notes": "ハンズフリー(呼びかけ語)に対応・軽量化"
+ "versionCode": 15,
+ "versionName": "0.1.15",
+ "notes": "「○○をかけて」でAmazon Musicを再生"
 }
