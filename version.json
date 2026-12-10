@@ -1,5 +1,5 @@
 {
- "versionCode": 17,
- "versionName": "0.1.17",
- "notes": "使うアプリをチェックで選べるように"
+ "versionCode": 19,
+ "versionName": "0.1.19",
+ "notes": "バックグラウンドの無効化・呼びかけ語の診断表示"
 }
